@@ -1,0 +1,6 @@
+{
+  "name": "Customer Operations Intelligence Platform",
+  "description": "Enterprise-grade operating system and intelligence layer for customer cases, bridging AI Agent containment and human support execution layers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
